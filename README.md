@@ -1,4 +1,4 @@
-# ICAR Postdoctoral Research Abroad: A Practical Manual
+# ICAR Postdoctoral Research Abroad: An Unofficial Practical Manual
 
 A practical, experience-based guide for ICAR scientists who are planning
 to pursue postdoctoral research opportunities at universities and
